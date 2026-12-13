@@ -34,4 +34,5 @@
 ^pkgdown$
 ^doc$
 ^Meta$
-
+^AGENTS\.md$
+^\.agents$
