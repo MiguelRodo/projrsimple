@@ -1,8 +1,9 @@
 Package: projrsimple
 Title: Initialise and run a simple project workflow
 Version: 1.0.5
-Authors@R: person("Miguel", "Rodo", , "miguel.rodo@uct.ac.za", role = c("aut", "cre"))
-Maintainer: Miguel Rodo <miguel.rodo@uct.ac.za>
+Authors@R: person("Miguel J.", "Rodo", email = "miguel.rodo@outlook.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-2036-4878"))
+Maintainer: Miguel J. Rodo <miguel.rodo@outlook.com>
 Description: This package provides tools for initializing and managing projects in R. It includes
            functions for setting up project directories, running scripts, and rendering documents.
 License: MIT + file LICENSE

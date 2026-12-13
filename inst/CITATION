@@ -5,7 +5,7 @@ bibentry(bibtype = "Misc",
          title = "projrsimple: Initialise and run a simple project workflow",
          author = person(given = "Miguel",
                          family = "Rodo",
-                         email = "miguel.rodo@uct.ac.za"),
+                         email = "miguel.rodo@outlook.com"),
          url = "https://github.com/MiguelRodo/projrsimple/#readme",
          abstract = "Initialise and run a simple project workflow",
          version = "1.0.0")
