@@ -20,7 +20,7 @@
       "@type": "Person",
       "givenName": "Miguel",
       "familyName": "Rodo",
-      "email": "miguel.rodo@uct.ac.za"
+      "email": "miguel.rodo@outlook.com"
     }
   ],
   "maintainer": [
@@ -28,7 +28,7 @@
       "@type": "Person",
       "givenName": "Miguel",
       "familyName": "Rodo",
-      "email": "miguel.rodo@uct.ac.za"
+      "email": "miguel.rodo@outlook.com"
     }
   ],
   "softwareRequirements": {
@@ -43,7 +43,7 @@
           "@type": "Person",
           "givenName": "Miguel",
           "familyName": "Rodo",
-          "email": "miguel.rodo@uct.ac.za"
+          "email": "miguel.rodo@outlook.com"
         }
       ],
       "name": "projrsimple: Initialise and run a simple project workflow",

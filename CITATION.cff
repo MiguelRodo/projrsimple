@@ -13,14 +13,14 @@ abstract: Initialise and run a simple project workflow
 authors:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 preferred-citation:
   type: generic
   title: 'projrsimple: Initialise and run a simple project workflow'
   authors:
   - family-names: Rodo
     given-names: Miguel
-    email: miguel.rodo@uct.ac.za
+    email: miguel.rodo@outlook.com
   url: https://github.com/MiguelRodo/projrsimple/#readme
   abstract: Initialise and run a simple project workflow
   version: 1.0.0
@@ -29,5 +29,5 @@ url: https://github.com/MiguelRodo/projrsimple/#readme
 contact:
 - family-names: Rodo
   given-names: Miguel
-  email: miguel.rodo@uct.ac.za
+  email: miguel.rodo@outlook.com
 
